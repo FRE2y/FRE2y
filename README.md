@@ -56,4 +56,4 @@ A couple relationship record website for:
 
 ## 📫 Contact
 
-- GitHub: https://github.com/yourname
+- GitHub: https://github.com/FRE2y
