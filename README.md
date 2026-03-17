@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm yyy 👋
 
-<!--
-**FRE2y/FRE2y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Frontend Developer (Learning React)  
+🌱 Currently building: PureUs  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+**Frontend**
+
+- HTML
+- CSS
+- JavaScript
+- React
+
+**Tools**
+
+- Git
+- GitHub
+- VSCode
+
+---
+
+## 📌 Projects
+
+### 🎬 Movie Ranking Website
+
+Tech: HTML + CSS + JavaScript + Axios  
+
+A movie ranking website similar to Maoyan movie charts.  
+Fetch movie data from API and render dynamic ranking list.
+
+---
+
+### 💕 PureUs (In Progress)
+
+Tech: React + Java + Spring Boot + MySQL  
+
+A couple relationship record website for:
+
+- Anniversary tracking
+- Love diary
+- Photo wall
+
+---
+
+## 🌱 Open Source
+
+- Contributed to open source projects on GitHub
+- Submitted multiple Pull Requests for frontend components
+- Familiar with GitHub collaboration workflow
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/yourname
